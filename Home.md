@@ -1,3 +1,6 @@
+clean org.jacoco:jacoco-maven-plugin:prepare-agent install -Dmaven.test.failure.ignore=false sonar:sonar
+
+
 1. OpenJDK 설치
  - https://www.azul.com/downloads/zulu/zulu-windows
  - 8u181 버전(.zip) 다운로드
